@@ -1,0 +1,36 @@
+TIBBIR HOLDER STATISTICS
+
+BASIC METRICS:
+• Total Supply: 1,000,000,000 TIBBIR
+• Total Holders: 57,796 wallets
+• Average Balance: 17,302 TIBBIR per wallet
+
+CONCENTRATION:
+• Top 100 holders control: 51.7% of supply
+• Remaining 57,696 holders: 48.3% of supply
+• Average balance (outside top 100): 8,372 TIBBIR
+
+HOLDER SIZE BREAKDOWN:
+• Whales (>10M TIBBIR): 11 wallets (187M TIBBIR)
+• Large (1M-10M): 89 wallets (330M TIBBIR)
+• Million+ holders: ~150 total (0.26% of all holders)
+• Median holder: ~8,000 TIBBIR (estimated)
+
+30-DAY HOLDER BEHAVIOR:
+• Top 100 holding/accumulating: 82%
+• Top 100 distributing: 18%
+• Net sentiment: Strong holding conviction
+
+SMART MONEY PRESENCE:
+• Verified Smart Trader wallets: 11 in top 100
+• Smart Trader holdings: 94.8M TIBBIR (18.3% of top 100)
+• These are Nansen-verified profitable traders
+
+KEY TAKEAWAYS:
+1. Relatively distributed (top 100 = 52% vs typical crypto 80%+)
+2. Majority of holders are small (avg 17K tokens)
+3. Strong holder conviction (82% holding/accumulating in top 100)
+4. Verified smart money presence (11 labeled traders)
+5. Most holders (~99.7%) hold less than 1M TIBBIR
+
+Source: Nansen API + Blockscout (on-chain verified)

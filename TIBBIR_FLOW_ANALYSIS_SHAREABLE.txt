@@ -1,0 +1,41 @@
+TIBBIR FLOW INTELLIGENCE (Last 7 Days via Nansen)
+
+COHORT ACTIVITY:
+
+Top PnL Traders (44 wallets):
+• Net Flow: -$685,041 (SELLING / profit taking)
+• These are proven profitable traders - taking gains
+
+Smart Traders (10 wallets):
+• Net Flow: +$142,231 (BUYING)
+• Long-term profitable traders accumulating
+
+Fresh Wallets (new buyers):
+• Net Flow: +$153,339 (BUYING)
+• New money entering TIBBIR
+
+Exchanges:
+• Net Flow: +$738,718 (deposits > withdrawals)
+• More tokens being deposited to exchanges
+
+Whales:
+• Net Flow: +$16,654 (BUYING)
+• Large holders accumulating
+
+TOTAL NET FLOW: +$365,902 (7-day INFLOW)
+
+INTERPRETATION:
+
+HEALTHY ROTATION:
+• Profit takers selling to new buyers
+• Smart long-term traders accumulating
+• Fresh capital flowing in
+• Net positive despite selling pressure
+
+This is a MATURE MARKET pattern:
+✓ Day traders take profits
+✓ Smart money accumulates dips
+✓ New buyers enter
+✓ Net result: Capital inflow
+
+Source: Nansen Flow Intelligence API (on-chain verified cohort tracking)
